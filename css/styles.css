@@ -1,0 +1,60 @@
+
+
+
+h1 {
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+video {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  margin-bottom: 1rem;
+}
+
+
+canvas {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  margin-bottom: 1rem;
+}
+
+button {
+  background: #00c6ff;
+  background: blue;
+  border: none;
+  color: #fff;
+  padding: 0.9rem 1.4rem;
+  font-size: 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+}
+
+
+#coords {
+  margin-top: 1rem;
+  color: blue;
+  text-decoration: none;
+  font-weight: 500;
+  background: rgba(255,255,255,0.1);
+  padding: 0.6rem 1rem;
+  border-radius: 12px;
+  transition: background 0.2s ease;
+}
+
+#coords:hover {
+  background: rgba(255,255,255,0.2);
+}
+
